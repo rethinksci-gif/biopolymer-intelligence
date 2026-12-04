@@ -1,0 +1,36 @@
+{
+  "month": "2026-11",
+  "runs": [
+    {
+      "run_id": "2026-11-20261204T061557Z-757ec5",
+      "month": "2026-11",
+      "started": "2026-12-04T06:15:57+00:00",
+      "finished": "2026-12-04T06:50:10+00:00",
+      "scanned_through": "2026-11-30",
+      "triage": "ran",
+      "triage_note": null,
+      "triage_model": "deepseek-flash",
+      "prompt_version": "1",
+      "budget": 60,
+      "llm_calls": 60,
+      "usage": {
+        "prompt_tokens": 273227,
+        "completion_tokens": 215946
+      },
+      "by_model": {
+        "deepseek-flash": {
+          "calls": 60,
+          "prompt_tokens": 273227,
+          "completion_tokens": 215946
+        }
+      },
+      "cost_usd": null,
+      "discovered": 1163,
+      "keyword_gate_rejected": 227,
+      "sent_to_llm": 918,
+      "shown": 132,
+      "triage_pending": 338,
+      "discovery_errors": []
+    }
+  ]
+}
